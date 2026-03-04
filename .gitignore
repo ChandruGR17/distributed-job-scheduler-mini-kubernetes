@@ -1,2 +1,4 @@
 .vscode-server/
 go/pkg/mod/
+.vscode-server/
+go/pkg/mod/
